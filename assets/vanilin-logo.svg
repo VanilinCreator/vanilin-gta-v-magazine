@@ -1,1 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900"><defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#8e9299"/></linearGradient><linearGradient id="r" x2="1" y2="1"><stop stop-color="#ff555d"/><stop offset="1" stop-color="#a8000a"/></linearGradient><filter id="g"><feGaussianBlur stdDeviation="18"/></filter></defs><rect width="900" height="900" fill="#08090b"/><ellipse cx="480" cy="430" rx="350" ry="320" fill="#c90012" opacity=".14" filter="url(#g)"/><path d="M0 680 120 650 180 700 260 620 340 690 420 610 520 700 620 630 700 690 790 620 900 670V900H0Z" fill="#15171b"/><g fill="#050607"><path d="M75 690V490h48v200zm-15-200 39-72 40 72zm700 200V460h55v230zm-15-230 42-76 43 76z"/><circle cx="770" cy="550" r="80" fill="none" stroke="#202329" stroke-width="8"/><circle cx="770" cy="550" r="8" fill="#202329"/></g><path d="M120 240H690L450 690 230 310H120L450 810 820 180H690L450 590 340 240Z" fill="#000" opacity=".7" transform="translate(0 18)"/><path d="M110 205H680L450 640 240 275H120L450 760 820 145H690L450 545 340 205Z" fill="url(#s)" stroke="#17191d" stroke-width="18" stroke-linejoin="bevel"/><path d="M690 145H820L450 760H330L650 250H560L450 545 510 410Z" fill="url(#r)" stroke="#4c090d" stroke-width="12" stroke-linejoin="bevel"/><path d="M100 190H690" stroke="#fff" stroke-opacity=".5" stroke-width="5"/><path d="M690 135H820" stroke="#ff4a52" stroke-width="8"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+<title id="title">Vanilin Edition emblem</title><desc id="desc">A clean symmetrical silver V with a red accent over a dark Los Santos skyline.</desc>
+<defs>
+ <linearGradient id="silver" x1="0" y1="0" x2="0.15" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".48" stop-color="#cbd0d7"/><stop offset="1" stop-color="#747b85"/></linearGradient>
+ <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6269"/><stop offset="1" stop-color="#b40010"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#9d101c" stop-opacity=".42"/><stop offset="1" stop-color="#08090b" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="900" height="900" fill="#08090b"/>
+<circle cx="450" cy="400" r="390" fill="url(#glow)"/>
+<path d="M0 700 75 700V590h48v110h45V535h54v165h45V610h55v90h60V560h45v140h48V600h58v100h42V530h55v170h47V590h52v110h48V650h68v250H0Z" fill="#15171d"/>
+<path d="M0 700H900" stroke="#343840" stroke-width="4"/>
+<path d="M190 190H330L450 525 570 190H710L505 710H395Z" fill="url(#silver)" stroke="#f4f5f7" stroke-opacity=".55" stroke-width="5" stroke-linejoin="round"/>
+<path d="M570 190H710L505 710H435L615 260H555Z" fill="url(#red)"/>
+<path d="M190 190H330L450 525" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="7"/>
+<path d="M450 760H" stroke="#fff"/>
+<text x="450" y="825" fill="#f3f4f6" font-family="Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="12" text-anchor="middle">VANILIN</text>
+<text x="450" y="865" fill="#ed303a" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="10" text-anchor="middle">EDITION</text>
+</svg>
